@@ -5,21 +5,15 @@ Site estático, sem etapa de build, para `https://playando.betorpf.com.br` (é o
 - `index.html`: página do app
 - `privacidade/index.html`: política de privacidade, exclusão de dados, termos de uso, licenças e contato
 
-## Antes de publicar
+## Publicação
 
-- O alias `playando@betorpf.com.br` precisa estar recebendo e-mail.
-- O nome do responsável na política deve ser o mesmo da conta no Play Console.
+No ar desde 22/12/2026, pelo GitHub Pages do repositório público `betorpf/playando-site` (branch `main`, pasta `/`), com HTTPS obrigatório. O DNS é um CNAME `playando` para `betorpf.github.io`, no Registro.br.
 
-## Publicar no GitHub Pages
+A fonte é esta pasta. Para atualizar o site, copie o conteúdo dela para a raiz daquele repositório, incluindo `CNAME` e `.nojekyll`, e faça o push.
 
-O repositório `betorpf.github.io` já usa o domínio `betorpf.com.br`, e cada repositório aceita um só domínio. Por isso, este site precisa de um repositório próprio.
+O nome do responsável na política deve ser o mesmo da conta no Play Console.
 
-1. Crie um repositório público (por exemplo, `playando-site`) com o conteúdo desta pasta na raiz, incluindo `CNAME` e `.nojekyll`.
-2. Em Settings > Pages, publique a partir da branch `main`, pasta `/ (root)`, e confirme o domínio `playando.betorpf.com.br`.
-3. No Registro.br, na zona DNS de `betorpf.com.br`, crie um registro CNAME: nome `playando`, destino `betorpf.github.io`.
-4. Quando o certificado sair, marque "Enforce HTTPS".
-
-## Painel do Meta (depois de publicar)
+## Painel do Meta
 
 Em Configurações do app > Básico:
 
