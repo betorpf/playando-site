@@ -3,6 +3,7 @@
 Site estático, sem etapa de build, para `https://playando.betorpf.com.br` (é o destino do QR dos cards).
 
 - `index.html`: página do app
+- `exclusao/index.html`: instruções de exclusão de dados, com endereço próprio para o painel do Meta. O texto repete a seção da política; mude os dois juntos
 - `privacidade/index.html`: política de privacidade, exclusão de dados, termos de uso, licenças e contato
 
 ## Publicação
@@ -22,7 +23,7 @@ Em Configurações do app > Básico:
 | Domínios do aplicativo | `playando.betorpf.com.br` |
 | URL da Política de Privacidade | `https://playando.betorpf.com.br/privacidade/` |
 | URL dos Termos de Serviço | `https://playando.betorpf.com.br/privacidade/#termos` |
-| URL de instruções de exclusão de dados | `https://playando.betorpf.com.br/privacidade/#exclusao` |
+| URL de instruções de exclusão de dados | `https://playando.betorpf.com.br/exclusao/` |
 
 ## No lançamento
 
