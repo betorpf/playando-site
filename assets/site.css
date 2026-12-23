@@ -42,7 +42,7 @@ code { font-size: .95em; }
   font-size: .875rem;
   text-decoration: none;
 }
-.marca img { width: 48px; height: 32px; }
+.marca img { width: 36px; height: 44px; }
 .nome span { color: var(--lime); }
 
 header { border-bottom: 2px solid var(--superficie); padding-block: .75rem; }
@@ -59,7 +59,7 @@ nav a { display: inline-flex; align-items: center; min-height: 48px; }
 }
 
 .capa { text-align: center; padding-block: 4rem 2rem; }
-.capa img { width: min(16rem, 70%); height: auto; }
+.capa img { width: min(10.125rem, 45%); height: auto; }
 .capa h1 { font-size: clamp(1.5rem, 8vw, 2.75rem); margin: 1.5rem 0 1rem; }
 .capa .lema { font-family: "Press Start 2P", monospace; font-size: .75rem; color: var(--secundario); }
 .capa .chamada { margin-block: 2rem; font-size: 1.25rem; }
